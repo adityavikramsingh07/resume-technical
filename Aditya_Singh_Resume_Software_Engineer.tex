@@ -1,0 +1,66 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,enumitem,titlesec}
+\usepackage[margin=1.4cm,top=1.1cm,bottom=1.1cm]{geometry}
+\usepackage[hidelinks,pdftitle={Aditya Singh - Resume},pdfauthor={Aditya Singh}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-5pt}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\setlist[itemize]{leftmargin=1.3em,itemsep=1.5pt,parsep=0pt,topsep=2pt,partopsep=0pt}
+\newcommand{\entry}[3]{\textbf{#1}#2\hfill\textit{#3}\par}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Aditya Singh}\\[3pt]
+\href{mailto:adityavsingh95@gmail.com}{adityavsingh95@gmail.com} \,|\, \href{https://github.com/adityavikramsingh07}{github.com/adityavikramsingh07}\\
+\href{https://linkedin.com/in/aditya-vikram-singh-831659252/}{linkedin.com/in/aditya-vikram-singh-831659252}
+\end{center}
+\vspace{-8pt}
+\section{Summary}
+Software engineer with 10+ months at Cisco building LLM-powered agents and production services in Python. Web project experience with TypeScript, React and FastAPI. Hands-on with Docker, Kubernetes, Kafka and REST APIs.
+\section{Experience}
+\entry{Cisco Systems}{ --- \textbf{\textit{AI Solutions Intern}}}{Gurugram, India | Feb 2026 -- Present}
+\begin{itemize}
+\item Built a \textbf{LangGraph-based agentic AI system} that investigates network incidents, correlates alarms, identifies probable root causes and generates evidence-backed root cause analysis (RCA) reports.
+\item Developed a \textbf{Multi-Agent Reasoning Architecture} and agent harness in which specialist agents select tools, run diagnostics and validate evidence.
+\item Integrated \textbf{platform APIs} through MCP (Model Context Protocol) tools, covering network, firewall, load balancer and virtualization platforms.
+\item Implemented \textbf{asynchronous execution} with semaphore-based concurrency limits to run investigations in parallel, and worked on \textbf{Kafka} event processing.
+\item Deployed containerized microservices to \textbf{production with Docker and Kubernetes}, covering service configuration, resource allocation, performance testing and troubleshooting.
+\item Used MongoDB (fault history), Dgraph and Redis (network topology) and SQLite (cooldowns that stop duplicate investigations).
+\item Analyzed \textbf{500+ network tickets} to test and improve automated RCA validation.
+\end{itemize}
+\section{Projects}
+\entry{\href{https://github.com/adityavikramsingh07/gpu-system}{GPU Supply Chain Multi-Agent System}}{ --- \textit{Prototype; Python, LangGraph, MCP, FastAPI, Redis}}{May 2026}
+\begin{itemize}
+\item Built a \textbf{FastAPI and LangGraph} system that sends a question to \textbf{11 specialist agents} through Redis queues and joins their results into one report.
+\item \textbf{Live demo} (sample data): \href{https://gpu-supply-chain-agents.onrender.com}{gpu-supply-chain-agents.onrender.com}. Failed jobs go back to the queue and recover.
+\end{itemize}
+\vspace{2pt}
+\entry{\href{https://github.com/adityavikramsingh07/Enterprise-Billing-Dashboard-for-SaaS-Healthcare-Platform}{Billing Dashboard Healthcare Platform}}{ --- \textit{TypeScript, React, Material UI}}{Aug 2023 -- Oct 2024}
+\begin{itemize}
+\item Built a clinic management dashboard with billing, appointments, inventory, staff and report screens.
+\end{itemize}
+\vspace{2pt}
+\entry{\href{https://github.com/adityavikramsingh07/Hate_speech_Prediction-_project}{Hate Speech Detection}}{ --- \textit{BERT, LSTM, CNN}}{Feb 2024 -- Apr 2024}
+\begin{itemize}
+\item Built a text classifier for real-world social media data with \textbf{77\% accuracy and 74\% F1-score}, including the preprocessing pipeline and hyperparameter tuning.
+\end{itemize}
+\section{Skills}
+\textbf{Languages:} Python, TypeScript, JavaScript, Java, SQL, C/C++, Bash, HTML5, CSS3\\
+\textbf{Frameworks:} FastAPI, Node.js, Express.js, React.js, Angular, Spring Boot, REST APIs\\
+\textbf{AI / LLM:} LangGraph, Multi-Agent Systems, MCP, LLMs, RAG, TensorFlow, Scikit-learn\\
+\textbf{Databases \& Messaging:} MySQL, MongoDB, Redis, SQLite, Dgraph, Kafka\\
+\textbf{Cloud \& DevOps:} AWS (Lambda, RDS, S3), Azure, GCP, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD\\
+\textbf{Fundamentals:} Data Structures and Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks
+\section{Education}
+\entry{Vellore Institute of Technology, Bhopal}{}{Oct 2022 -- July 2026}
+B.Tech in Computer Science, CGPA 8.45\par
+\entry{St. Fidelis College, Lucknow}{ --- Class XII: 81\%, Class X: 88\%}{April 2018 -- May 2021}
+\section{Achievements}
+\begin{itemize}
+\item \textbf{Smart India Hackathon 2023:} Qualified through three internal rounds among 500+ participants.
+\item \textbf{Amdocs Graduate Gen AI Hackathon 2024:} Advanced to the prototype submission round in a national pool.
+\item \textbf{IBM Gen AI Using IBM Watsonx:} Certified with an overall score of 81.11\%.
+\end{itemize}
+\end{document}
